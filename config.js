@@ -20,7 +20,7 @@ global.website = process.env.GURL || "https://whatsapp.com/channel/0029Vakp0UnIC
 global.THUMB_IMAGE = process.env.THUMB_IMAGE || process.env.IMAGE || "https://i.imgur.com/vRR63CN.jpeg,https://i.imgur.com/ovCfp9J.jpeg,https://i.imgur.com/edzo5dj.jpeg";
 global.devs = "https://wa.me/50931461936 , https://wa.me/50931461936";
 global.sudo = process.env.SUDO || "50931461936";
-global.owner = process.env.OWNER_NUMBER || "PUT YOUR OWNER NUMBER";
+global.owner = process.env.OWNER_NUMBER || "923180659844";
 global.style = process.env.STYLE || "3";
 global.gdbye = process.env.GOODBYE || "false";
 global.wlcm = process.env.WELCOME || "true";
@@ -43,7 +43,7 @@ global.scan = "https://drk-tech-2.onrender.com/";
 
 global.SESSION_ID =
   process.env.SESSION_ID ||
-  "mettre votre session ici"
+  "{"noiseKey":{"private":{"type":"Buffer","data":"ULHGBV+T1+DrRHPvfpWhdwr7iKgpzOQTNPbF4hCF5lA="},"public":{"type":"Buffer","data":"KdYF/xjTg/lU/6q2HRfGLF89byae63OurfUtTADuxSU="}},"pairingEphemeralKeyPair":{"private":{"type":"Buffer","data":"COq6mVyWIp9Ql4GJ9XIMXflshrDVXjPT9W3HQDmjkEw="},"public":{"type":"Buffer","data":"UXppUedfROL59gS2BDrIovSoHfXcOUg9MAxVnypXdk4="}},"signedIdentityKey":{"private":{"type":"Buffer","data":"cEnTTV4z/Oz9sKGGJQehCqXVYlJKVzxFx186GIkb7mU="},"public":{"type":"Buffer","data":"S/S8aMj5JujGqIC9VWcPPuXmiOwok72qWCx+3i0wp20="}},"signedPreKey":{"keyPair":{"private":{"type":"Buffer","data":"gI8a1RZnxNd7oUjuuSpXp+LT8NOe6lii8wFtfY8A9Uo="},"public":{"type":"Buffer","data":"3bOYRD0XPfmWPDJ9U3ciJp+wEalOoEo9FLYAyP/wU3k="}},"signature":{"type":"Buffer","data":"jzJm7t8rm7721ijrHC8zIuBu6CsmyorFORpzvZ97ncn+upVN/w7uBEBZ10S9+TTIYDW/zmfYiB0fN5hzSYDCBA=="},"keyId":1},"registrationId":137,"advSecretKey":"VMRPZxJKmspoP6Z6UJkvlSmTgCgiJ1bi3IZqfsFuZqQ=","processedHistoryMessages":[],"nextPreKeyId":31,"firstUnuploadedPreKeyId":31,"accountSyncCounter":0,"accountSettings":{"unarchiveChats":false},"deviceId":"9tRFdHGkQFO8qge6WOaquQ","phoneId":"f38ca601-e3aa-4786-ab18-bd24053bd530","identityId":{"type":"Buffer","data":"FuiJdYmAAjkV9QrLw3R58yalypI="},"registered":true,"backupToken":{"type":"Buffer","data":"oAxWLQMBM5YJnuFbkp1sQye6NWw="},"registration":{},"pairingCode":"3BKZZT12","me":{"id":"923180659844:50@s.whatsapp.net","lid":"237052633317611:50@lid"},"account":{"details":"CPrAgdEFEJyatLwGGAEgACgA","accountSignatureKey":"HUWsqSHVzA9zOnusbzJ8a7iJdB2+N6tpx/Ehx9auG3w=","accountSignature":"aIuZ1yQAo8GCy+iQ/wfrLxDt4y2ckE/DvpZeVk2+pTHvoOcHWuaVsvz6nWkbAqBRD7LlKdYJX3mwt3zgvf2mCQ==","deviceSignature":"RiXcNQa/Y9sl4sfCXdvYuLqJYjDy7EpuRr2tZ7N9V88BP1HFKJfkvWqglP2mi2OAnezYifFdWyoeBeqfVNceBg=="},"signalIdentities":[{"identifier":{"name":"923180659844:50@s.whatsapp.net","deviceId":0},"identifierKey":{"type":"Buffer","data":"BR1FrKkh1cwPczp7rG8yfGu4iXQdvjeracfxIcfWrht8"}}],"platform":"android","lastAccountSyncTimestamp":1737297184,"myAppStateKeyId":"AAAAANxM"}"
 module.exports = {
   menu: process.env.MENU || "1",
   HANDLERS: process.env.PREFIX || ".",
