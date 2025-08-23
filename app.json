@@ -1,15 +1,15 @@
 {
-    "name": "DRK-RAGNA-1.0",
-    "description": "Simple WhatsApp Bot🤖 For the  𝙎-𝙏𝞢𝞜",
+    "name": "SUMAN BOT",
+    "description": "Simple WhatsApp Bot🤖 For the  LEBU👽",
     "logo": "https://endpoint.web.id/server/file/I8dkDXm1nJDtOI75.jpg",
     "keywords": ["Dark", "STEN", "DRK-RAGNA-1.0"],
     "success_url": "/",
     "stack": "container",
   
     "env": {
-      "OWNER_NAME": {
-        "description": "Name for Bot Owner",
-        "value": " 𝙎-𝙏𝞢𝞜",
+      "OWNER_NAME": {suman bot }
+        "description": "917679396342",
+        "value": " 𝙎uman",
         "required": true
       },
   
@@ -37,10 +37,10 @@
         "description": "Thumbnail",
         "value": "https://i.imgur.com/edzo5dj.jpeg"
       },
-      "BOT_NAME": {
-        "description": " NAME FOR BOT",
+      "BOT_NAME": {Suman}
+        "description": "LABU BOT",
         "required": false,
-        "value": "*DR┘𝑫𝑹𝑲-𝑹𝑨𝑮𝑵𝑨𖤐*"
+        "value": "*SUMAN𖤐*"
       },
       "TZ": {
         "description": "Put TIME_ZONE according to your location",
@@ -103,7 +103,7 @@
       },
       "OWNER_NUMBER": {
         "description": "The phone numbers of the users who you want to be admin for the bot (should be in international format without + and multiple numbers must be separated by a comma \",\")",
-        "value": "50931461936"
+        "value": "917679396342"
       },
       "SESSION_ID": {
         "description": "put your SESSION_ID here.",
@@ -115,12 +115,12 @@
       },
       "PACK_NAME": {
         "description": "Put Sticker Pack_Name.",
-        "value": "*DR┘𝑫𝑹𝑲-𝑹𝑨𝑮𝑵𝑨𖤐*",
+        "value": "*SUMAN BOT𖤐*",
         "required": false
       },
       "PACK_AUTHER": {
         "description": "Put Sticker Author_Name.",
-        "value": "𝐃𝐑𝐊_𝐒𝐓_𝐓𝐞𝐜𝐡",
+        "value": "S",
         "required": false
       }  
   },
@@ -149,3 +149,4 @@
     }
   ]
 }
+SUMAN
